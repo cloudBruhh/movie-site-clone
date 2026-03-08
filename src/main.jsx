@@ -16,6 +16,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="title/:id" element={<DetailsPage />} />
           <Route path="watch/:id" element={<PlayerPage />} />
         </Route>
+
       </Routes>
     </BrowserRouter>
   </StrictMode>,
